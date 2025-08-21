@@ -1,0 +1,24 @@
+/include
+/api_admin/includes/conf.php
+# dependencies C:\xampp\htdocs\moto_funnel\demo
+/demo/node_modules
+/demo/.pnp
+/demo/.pnp.js
+
+# testing
+/demo/coverage
+
+# production
+/demo/build
+
+# misc
+/demo/.DS_Store
+/demo/.env.local
+/demo/.env.development.local
+/demo/.env.test.local
+/demo/.env.production.local
+
+/demo/npm-debug.log*
+/demo/yarn-debug.log*
+/demo/yarn-error.log*
+/demo/node_modules
